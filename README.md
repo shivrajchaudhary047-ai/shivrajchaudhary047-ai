@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shivraj 👋
 
-<!--
-**shivrajchaudhary047-ai/shivrajchaudhary047-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔒 B.Tech Cybersecurity (4th Sem) | Vikrant University  
+🐍 Python Developer | Day 20/100 Code with Harry
+🎯 Defensive Security | Future SOC Analyst
 
-Here are some ideas to get you started:
+## 🚀 Featured Project
+[![Port Scanner](https://github-readme-stats.vercel.app/api/pin/?username=shivrajchaudhary047-ai&repo=Advance-Port-Scanner)](https://github.com/shivrajchaudhary047-ai/Advance-Port-Scanner)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Learning Journey
+- ✅ Advance Port Scanner (Complete)
+- ⏳ Wireshark Analysis (Next)
+- ⏳ Nmap Mastery
+
+📫 [LinkedIn](https://www.linkedin.com/in/shivraj-1795bb349/)
