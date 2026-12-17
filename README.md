@@ -32,4 +32,4 @@
 ### 📫 Connect With Me
 
 * **LinkedIn:** [linkedin.com/in/shivraj-chaudhary-cyber](https://www.linkedin.com/in/shivraj-chaudhary-cyber)
-* **TryHackMe:** `shivrajchaudhary047`
+* **TryHackMe:** [tryhackme.com/p/shivrajchaudhary047](https://tryhackme.com/p/shivrajchaudhary047)
