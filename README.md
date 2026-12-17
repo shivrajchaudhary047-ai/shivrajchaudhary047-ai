@@ -31,5 +31,5 @@
 
 ### 📫 Connect With Me
 
-* **LinkedIn:** [linkedin.com/in/shivraj-1795bb349](https://www.linkedin.com/in/shivraj-1795bb349/)
+* **LinkedIn:** [linkedin.com/in/shivraj-chaudhary-cyber](https://www.linkedin.com/in/shivraj-chaudhary-cyber)
 * **TryHackMe:** `shivrajchaudhary047`
